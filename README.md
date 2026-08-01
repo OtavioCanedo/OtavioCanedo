@@ -1,38 +1,73 @@
-# Olá! Me chamo Otávio Canedo 👋
-## Seja bem vindo ao meu perfil no Github
+# Olá, eu sou o Otávio Canedo 👋
 
-- 🎓 Bacharel em Ciência da Computação pela Pontifícia Universidade Católica de Minas Gerais.
-- Trabalhando como Analista de Desenvolvimento, na PUC Minas, desde março de 2025.
-- 💻 Experiência profissional de mais de 3 anos em Desenvolvimento Web, utilizando diversas tecnologias, como Next.js, Typescript, Tailwind.css, Shadcn UI, Material UI, e também tenho conhecimentos em Desenvolvimento Mobile, com React Native e Expo, além de versionamento de código com Git e Github e SCRUM com Jira.
+### Tech Lead Front-end | React • Next.js • TypeScript
 
-<div>
-  <a href="https://github.com/OtavioCanedo">
-  <img height="167em" src="https://github-readme-stats.vercel.app/api?username=OtavioCanedo&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" />
-  <img height="167em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OtavioCanedo&layout=compact&langs_count=16&theme=dracula" />
+💻 Desenvolvedor Front-end com mais de **3 anos de experiência** criando aplicações web escaláveis utilizando React, Next.js e TypeScript.
+
+Atualmente atuo como **Analista de Desenvolvimento (Tech Lead Front-end)** na **PUC Minas**.
+
+---
+
+## 🚀 Sobre mim
+
+- 🎓 Bacharel em Ciência da Computação – PUC Minas
+- 📚 Pós-graduação em Ciência de Dados Aplicada à Saúde
+- ⚛️ Especialista em React, Next.js e TypeScript
+- 📱 Experiência com React Native e Expo
+- ☁️ Experiência com Azure, Docker e GitHub Actions
+- ⚡ Foco em Arquitetura Front-end, Performance e UX
+
+---
+
+## 🛠 Stack
+
+<div align="center">
+
+[![My Skills](https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,nodejs,docker,azure,git,github,githubactions,mysql,python,java,vscode,figma,postman,npm,yarn&perline=9)](https://skillicons.dev)
+
 </div>
 
-## Ferramentas e Tecnologias
-  
-<div style="display: inline_block"><br>
-  <img align="center" alt="Canedo-Reactjs" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Canedo-Nextjs" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg">
-  <img align="center" alt="Canedo-MaterialUI" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/materialui/materialui-original.svg">
-  <img align="center" alt="Canedo-JS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Canedo-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Canedo-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Canedo-MySQL" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
-  <img align="center" alt="Canedo-Git" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
-  <img align="center" alt="Canedo-GitHub" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg">
-  <img align="center" alt="Canedo-Nodejs" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
-  <img align="center" alt="Canedo-Java" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
-  <img align="center" alt="Canedo-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Canedo-Jira" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jira/jira-original.svg">
+### Também trabalho com
+
+- Shadcn UI
+- TanStack Query
+- Zustand
+- React Hook Form
+- REST APIs
+- SignalR
+- SCRUM
+- GitHub Actions
+
+---
+
+## 🔥 Contribuições
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=OtavioCanedo&theme=tokyonight&hide_border=true"/>
+
 </div>
-  
-## Contato
-  
-<div>
-  <a href ="mailto:otaviocanedodev@outlook.com"><img height="35em" src="https://img.shields.io/badge/-Email-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/otaviocanedo" target="_blank"><img height="35em" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-  <a href="https://docs.google.com/document/d/e/2PACX-1vQXe7pTLYrm9hgTDQsOWzKoR59wsPc5DC2BvPY4I_4e0nAcGH3-XC3coING0gbxTw/pub" target="_blank"><img height="35em" src="https://img.shields.io/badge/-Curriculo-%230077B5?style=for-the-badge&logo=curriculo&logoColor=white" target="_blank"></a>
+
+---
+
+## 📫 Contato
+
+<div align="center">
+
+<a href="mailto:SEU_EMAIL">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/otaviocanedo">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+⭐ Obrigado pela visita!
+
 </div>
