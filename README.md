@@ -8,7 +8,7 @@ Atualmente atuo como **Analista de Desenvolvimento (Tech Lead Front-end)** na **
 
 ---
 
-## 🚀 Sobre mim
+## Sobre mim
 
 - 🎓 Bacharel em Ciência da Computação – PUC Minas
 - 📚 Pós-graduação em Ciência de Dados Aplicada à Saúde
