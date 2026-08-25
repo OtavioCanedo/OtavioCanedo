@@ -1,14 +1,16 @@
-# Olá, eu sou o Otávio Canedo 👋
+<h1 align="center">Olá, eu sou o Otávio Canedo 👋</h1>
 
-### Tech Lead Front-end | React • Next.js • TypeScript
+<h3 align="center">Tech Lead Front-end | React • Next.js • TypeScript</h3>
 
-💻 Desenvolvedor Front-end com **4 anos de experiência** criando aplicações web escaláveis utilizando React, Next.js e TypeScript.
 
-Atualmente atuo como **Analista de Desenvolvimento (Tech Lead Front-end)** na **PUC Minas**.
+<p align="center">
+  💻 Desenvolvedor Front-end com <b>4 anos de experiência</b> criando aplicações web escaláveis com React, Next.js e TypeScript.<br/>
+  Atualmente estou como <b>Analista de Desenvolvimento (Tech Lead Front-end)</b> na <b>PUC Minas</b>.
+</p>
 
 ---
 
-## Sobre mim
+## 👨‍💻 Sobre mim
 
 - 🎓 Bacharel em Ciência da Computação – PUC Minas
 - 📚 Pós-graduação em Ciência de Dados Aplicada à Saúde
@@ -16,10 +18,11 @@ Atualmente atuo como **Analista de Desenvolvimento (Tech Lead Front-end)** na **
 - 📱 Experiência com React Native e Expo
 - ☁️ Experiência com Azure, Docker e GitHub Actions
 - ⚡ Foco em Arquitetura Front-end, Performance e UX
+- 🌱 Sempre estudando novas formas de escrever código mais limpo e escalável
 
 ---
 
-## 🛠 Stack
+## 🛠 Stack principal
 
 <div align="center">
 
@@ -29,24 +32,20 @@ Atualmente atuo como **Analista de Desenvolvimento (Tech Lead Front-end)** na **
 
 ### Também trabalho com
 
-- Shadcn UI
-- TanStack Query
-- Zustand
-- React Hook Form
-- REST APIs
-- SignalR
-- SCRUM
-- GitHub Actions
+`Shadcn UI` `TanStack Query` `Zustand` `React Hook Form` `REST APIs` `SignalR` `SCRUM` `GitHub Actions`
 
 ---
 
-## 🔥 Contribuições
+## 📊 Estatísticas do GitHub
 
-<div align="center">
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=OtavioCanedo&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OtavioCanedo&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-<img src="https://streak-stats.demolab.com?user=OtavioCanedo&theme=tokyonight&hide_border=true"/>
-
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=OtavioCanedo&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
