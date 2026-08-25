@@ -23,7 +23,7 @@ Atualmente atuo como **Analista de Desenvolvimento (Tech Lead Front-end)** na **
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,nodejs,docker,azure,git,github,githubactions,mysql,python,java,vscode,figma,postman,npm,yarn&perline=9)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,nodejs,docker,azure,git,github,githubactions,mysql,python,java,vscode,figma,postman,npm,yarn,angular,vue,windows,linux&perline=11)](https://skillicons.dev)
 
 </div>
 
@@ -54,7 +54,7 @@ Atualmente atuo como **Analista de Desenvolvimento (Tech Lead Front-end)** na **
 
 <div align="center">
 
-<a href="mailto:SEU_EMAIL">
+<a href="mailto:otavionevescoc31@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
