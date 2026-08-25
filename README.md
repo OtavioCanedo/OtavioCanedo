@@ -26,7 +26,7 @@
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,nodejs,docker,azure,git,github,githubactions,mysql,postgres,python,java,vscode,figma,postman,npm,yarn,angular,vue,windows,linux&perline=12)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,nodejs,docker,azure,git,github,githubactions,mysql,postgres,python,java,vscode,figma,postman,npm,angular,vue,windows,linux&perline=12)](https://skillicons.dev)
 
 </div>
 
