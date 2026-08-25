@@ -2,7 +2,7 @@
 
 ### Tech Lead Front-end | React • Next.js • TypeScript
 
-💻 Desenvolvedor Front-end com mais de **3 anos de experiência** criando aplicações web escaláveis utilizando React, Next.js e TypeScript.
+💻 Desenvolvedor Front-end com **4 anos de experiência** criando aplicações web escaláveis utilizando React, Next.js e TypeScript.
 
 Atualmente atuo como **Analista de Desenvolvimento (Tech Lead Front-end)** na **PUC Minas**.
 
