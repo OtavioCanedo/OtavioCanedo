@@ -18,7 +18,6 @@
 - 📱 Experiência com React Native e Expo
 - ☁️ Experiência com Azure, Docker e GitHub Actions
 - ⚡ Foco em Arquitetura Front-end, Performance e UX
-- 🌱 Sempre estudando novas formas de escrever código mais limpo e escalável
 
 ---
 
