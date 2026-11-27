@@ -1,11 +1,10 @@
 <h1 align="center">Olá, eu sou o Otávio Canedo 👋</h1>
 
-<h3 align="center">Tech Lead Front-end | React • Next.js • TypeScript</h3>
-
+<h3 align="center">Desenvolvedor Full Stack | Tech Lead Front-end | React • Next.js • TypeScript • .NET</h3>
 
 <p align="center">
-  💻 Desenvolvedor Front-end com <b>4 anos de experiência</b> criando aplicações web escaláveis com React, Next.js e TypeScript.<br/>
-  Atualmente estou como <b>Analista de Desenvolvimento (Tech Lead Front-end)</b> na <b>PUC Minas</b>.
+  💻 Desenvolvedor com <b>mais de 4 anos de experiência</b>, com foco em front-end (React, Next.js e TypeScript) e atuação em back-end com .NET e Python.<br/>
+  Atualmente estou como <b>Analista de Desenvolvimento (Tech Lead Front-end)</b> na <b>PUC Minas</b>, em plataformas de inovação na área da saúde.
 </p>
 
 ---
@@ -13,11 +12,13 @@
 ## 👨‍💻 Sobre mim
 
 - 🎓 Bacharel em Ciência da Computação – PUC Minas
-- 📚 Pós-graduação em Ciência de Dados Aplicada à Saúde
-- ⚛️ Especialista em React, Next.js e TypeScript
+- 📚 Pós-graduação em Ciência de Dados Aplicada à Saúde (em andamento)
+- ⚛️ Foco em React, Next.js e TypeScript, com arquitetura front-end e Design System (Tailwind CSS + ShadCN UI)
+- 🔧 Back-end: CRUDs e APIs REST em .NET, participação na refatoração para microsserviços (gateway e storage) e rotina de OMR em Python
+- 🗄️ Bancos relacionais: MySQL e PostgreSQL
 - 📱 Experiência com React Native e Expo
-- ☁️ Experiência com Azure, Docker e GitHub Actions
-- ⚡ Foco em Arquitetura Front-end, Performance e UX
+- 🚀 CI/CD com GitHub Actions e deploy em servidor Linux (Nginx e PM2)
+- 🤖 Uso de IA no fluxo de desenvolvimento, com CLAUDE.md e agentes por tarefa nos repositórios
 
 ---
 
@@ -25,13 +26,25 @@
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,nodejs,docker,azure,git,github,githubactions,mysql,postgres,python,java,vscode,figma,postman,npm,angular,vue,windows,linux&perline=11)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,cs,dotnet,python,mysql,postgres,redis,supabase,git,github,githubactions,linux,nginx,vitest,sentry&perline=10)](https://skillicons.dev)
 
 </div>
 
 ### Também trabalho com
 
-`Shadcn UI` `TanStack Query` `Zustand` `React Hook Form` `REST APIs` `SignalR` `SCRUM` `GitHub Actions`
+`ShadCN UI` `TanStack Query` `Zustand` `React Hook Form` `React Native` `Expo` `REST APIs` `GraphQL` `SignalR` `Swagger/OpenAPI` `Microsserviços` `SCRUM`
+
+### Conhecimento em
+
+`NestJS` `Python` `SQL`
+
+---
+
+## 🚀 Projetos em destaque
+
+- 🏆 **SimVocal** – Simulador clínico com IA e comunicação em tempo real (SignalR). Em produção, com mais de 2.000 usuários cadastrados nos 3 campi da PUC Minas. **3º lugar no Prêmio Laerdal SUN Brasil 2026**
+- 🏥 **SIM** – Plataforma de gestão do Centro de Simulação Clínica: estoque por almoxarifado, reservas com validação de agenda e fluxo de aprovação por perfil
+- 📝 **ADAMED** – Sistema de correção automatizada de provas, com front-end em Next.js e rotina de OMR em Python
 
 ---
 
@@ -46,6 +59,14 @@
   <img src="https://streak-stats.demolab.com?user=OtavioCanedo&theme=tokyonight&hide_border=true" />
 </p>
 
+---
+
+## 📫 Contato
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/otaviocanedo"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:otaviocanedodev@outlook.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" /></a>
+</p>
 ---
 
 ## 📫 Contato
