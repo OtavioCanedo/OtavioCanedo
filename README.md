@@ -18,7 +18,6 @@
 - 🗄️ Bancos relacionais: MySQL e PostgreSQL
 - 📱 Experiência com React Native e Expo
 - 🚀 CI/CD com GitHub Actions e deploy em servidor Linux (Nginx e PM2)
-- 🤖 Uso de IA no fluxo de desenvolvimento, com CLAUDE.md e agentes por tarefa nos repositórios
 
 ---
 
