@@ -63,10 +63,9 @@
 ## 📫 Contato
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/otaviocanedo" target="_blank" rel=”noopener noreferrer”><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"  /></a>
-  <a href="mailto:otaviocanedodev@outlook.com" target="_blank" rel=”noopener noreferrer”><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white"  /></a>
+  <a href="https://www.linkedin.com/in/otaviocanedo" target="_blank" rel=”noopener noreferrer”><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:otaviocanedodev@outlook.com" target="_blank" rel=”noopener noreferrer”><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" /></a>
 </p>
----
 
 <div align="center">
 
