@@ -3,8 +3,8 @@
 <h3 align="center">Desenvolvedor Full Stack | Tech Lead Front-end | React • Next.js • TypeScript • .NET</h3>
 
 <p align="center">
-  💻 Desenvolvedor com <b>mais de 4 anos de experiência</b>, com foco em front-end (React, Next.js e TypeScript) e atuação em back-end com .NET e Python.<br/>
-  Atualmente estou como <b>Analista de Desenvolvimento (Tech Lead Front-end)</b> na <b>PUC Minas</b>, em plataformas de inovação na área da saúde.
+  💻 Desenvolvedor com <b>mais de 4 anos de experiência</b>, com foco em front-end<br/> (React, Next.js e TypeScript) e atuação em back-end com .NET e Python.<br/>
+  Atualmente estou como <b>Analista de Desenvolvimento (Tech Lead Front-end)</b><br/> na <b>PUC Minas</b>, em plataformas de inovação na área da saúde.
 </p>
 
 ---
